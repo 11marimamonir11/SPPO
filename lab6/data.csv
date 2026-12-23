@@ -1,0 +1,6 @@
+id,name,x,y,creationDate,realHero,hasToothpick,impactSpeed,soundtrackName,minutesOfWaiting,mood,carName,carCool
+4,lll,4444,4444444,2026-04-01,true,,30.0,kk,,APATHY,,
+1,mm,4,5,2026-02-21,true,,-60.0,lol,,RAGE,,
+2,ll,7,7,2026-02-21,false,,60.0,ll,,RAGE,,
+5,ff,55,55,2026-04-01,false,,40.0,kk,,APATHY,,
+3,ss,333,333,2026-03-31,true,,10.0,lam,,RAGE,lol,
